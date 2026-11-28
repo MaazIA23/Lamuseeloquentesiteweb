@@ -10,13 +10,18 @@
       "resume": "Mazidath Bello part de son propre vécu pour démontrer une idée : chacun peut devenir un orateur confiant. Les expériences les plus banales d'une vie peuvent devenir une signature oratoire, ce qui fait l'unicité d'une parole.",
       "formats": [
         "E-book · 7 000 FCFA",
-        "Papier · 10 000 FCFA (France et Cotonou)"
+        "Papier · 10 000 FCFA (France et Cotonou)",
+        "Papier · sur Amazon"
       ],
       "prix": "7 000 FCFA",
       "prixBarre": "",
       "achat": {
         "label": "Acheter l'e-book",
         "url": "https://sxmcjdek.mychariow.shop/prd_cvirprbb",
+        "amazon": {
+          "label": "Commander sur Amazon",
+          "url": "https://amzn.eu/d/007YRuiK"
+        },
         "papier": {
           "label": "Commander la version papier · 10 000 FCFA",
           "whatsapp": "Bonjour, je souhaite commander la version papier du livre « Chroniques d'une voix qui s'est révélée »."
