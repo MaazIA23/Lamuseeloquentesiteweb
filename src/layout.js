@@ -113,7 +113,7 @@ const barreMobile = (b) =>
 /** Bandeau de consentement : les contenus tiers (YouTube) ne se chargent qu'après accord. */
 const bandeauCookies = `<div class="cookies" data-cookies role="dialog" aria-live="polite" aria-labelledby="cookies-titre" hidden>
   <p class="cookies__titre" id="cookies-titre">Vos données personnelles</p>
-  <p class="cookies__texte">Ce site collecte certaines informations, notamment lorsque vous remplissez un formulaire, et utilise des cookies techniques nécessaires à son fonctionnement, conformément au Code du numérique en République du Bénin (loi n°&nbsp;2017-20 du 20&nbsp;avril&nbsp;2018). Acceptez-vous la collecte et le traitement de vos données dans ces conditions ?</p>
+  <p class="cookies__texte">Ce site collecte certaines informations, notamment lorsque vous remplissez un formulaire, et utilise des cookies techniques nécessaires à son fonctionnement, conformément au Code du numérique en République du Bénin (loi n°&nbsp;2017-20 du 20&nbsp;avril&nbsp;2018) et au RGPD. Acceptez-vous la collecte et le traitement de vos données dans ces conditions ?</p>
   <p class="cookies__liens"><a href="/confidentialite/#cookies">Politique de confidentialité</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="/cgv/">CGV</a></p>
   <div class="cookies__actions">
     <button class="btn btn--petit btn--ligne" type="button" data-cookies-choix="non">Je refuse</button>
