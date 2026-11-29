@@ -150,7 +150,7 @@ module.exports = function accueil({ site, accueil: a, sac, temoignages, evenemen
         <p class="index">Concours · Cotonou</p>
         <h3 class="signature__titre">Deux Minutes Pour Convaincre</h3>
         <p>Deux orateurs, une même thématique, deux thèses opposées. Aucun texte préparé, et 120 secondes chacun pour convaincre.</p>
-        <p class="chrono"><span>02:00</span> 3ème édition en mars 2027</p>
+        <p class="chrono">3ème édition en mars 2027</p>
         <a class="lien" href="/evenements/#deux-minutes-pour-convaincre">Découvrir l'édition ${icon.fleche}</a>
       </article>
       <article class="signature signature--voix" data-reveal>
