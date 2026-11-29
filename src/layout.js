@@ -41,11 +41,12 @@ function header(site, page) {
 <a class="evitement" href="#contenu">Aller au contenu</a>
 <header class="entete${page.enteteSombre ? " entete--sombre" : ""}" data-entete>
   <div class="conteneur entete__in">
-    <a class="marque" href="/" aria-label="${esc(site.nom)}, accueil">
+    <a class="marque notranslate" translate="no" href="/" aria-label="${esc(site.nom)}, accueil">
       <img src="/assets/brand/pictogramme-180.png" width="44" height="44" alt="">
       <span>La Muse <b>Éloquente</b></span>
     </a>
     <nav class="entete__nav" aria-label="Navigation principale">${nav}</nav>
+    <div class="langue notranslate" translate="no" role="group" aria-label="Langue · Language"><button type="button" data-lang="fr" lang="fr">FR</button><button type="button" data-lang="en" lang="en">EN</button></div>
     <a class="btn btn--petit entete__cta" href="${site.ctaNavigation.url}">${esc(site.ctaNavigation.label)}</a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu-mobile" data-burger>
       <span></span><span></span><span class="sr">Ouvrir le menu</span>
