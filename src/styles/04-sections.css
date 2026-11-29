@@ -597,3 +597,9 @@
 /* Paiement en deux fois (page privée) */
 .deux-fois { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); max-width: 820px; margin-inline: auto; }
 .deux-fois__etape { margin-bottom: var(--e-4); }
+
+/* Formulaire de témoignage */
+.formulaire__accord { display: flex; gap: 10px; align-items: flex-start; font-size: var(--t-petit); line-height: 1.5; color: var(--encre); cursor: pointer; }
+.formulaire__accord input { flex: none; width: 18px; height: 18px; margin-top: 2px; accent-color: var(--bleu); }
+.formulaire__note a { color: var(--bleu); }
+.temoignages__laisser { margin-top: var(--e-6); text-align: center; }

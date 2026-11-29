@@ -88,6 +88,7 @@ function footer(site) {
         ${site.contact.email ? `<a href="mailto:${site.contact.email}">${esc(site.contact.email)}</a>` : ""}
         <a href="${wa(site)}"${ext("https:")}>WhatsApp <span class="nowrap">${esc(site.contact.whatsappAffiche)}</span></a>
         <a href="/travailler-avec-moi/#devis">Demande de devis</a>
+        <a href="/temoignage/">Laisser un témoignage</a>
       </div>
       <div class="pied__col">
         <h2>Réseaux</h2>

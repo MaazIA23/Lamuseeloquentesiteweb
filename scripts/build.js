@@ -175,6 +175,8 @@ const pages = [
   { chemin: "/mentions-legales/", gabarit: legal.mentions, titre: "Mentions légales · La Muse Éloquente", noindex: noindexLegal },
   { chemin: "/confidentialite/", gabarit: legal.confidentialite, titre: "Confidentialité · La Muse Éloquente", noindex: noindexLegal },
   { chemin: "/cgv/", gabarit: legal.cgv, titre: "Conditions générales de vente · La Muse Éloquente", noindex: noindexLegal },
+  { chemin: "/temoignage/", gabarit: require("../src/pages/temoignage"), titre: "Laisser un témoignage · La Muse Éloquente", description: "Formation, accompagnement, livre ou conférence : partagez votre expérience avec La Muse Éloquente.", enteteSombre: true },
+  { chemin: "/merci-temoignage/", gabarit: require("../src/pages/temoignage").merci, titre: "Merci · La Muse Éloquente", noindex: true, enteteSombre: true },
   { chemin: "/merci/", gabarit: legal.merci, titre: "Merci · La Muse Éloquente", noindex: true, enteteSombre: true },
   { chemin: "/merci-paiement/", gabarit: legal.merciPaiement, titre: "Paiement confirmé · La Muse Éloquente", noindex: true },
   { chemin: "/404.html", gabarit: legal.introuvable, titre: "Page introuvable · La Muse Éloquente", noindex: true, enteteSombre: true }

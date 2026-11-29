@@ -181,6 +181,7 @@ module.exports = function accueil({ site, accueil: a, sac, temoignages, evenemen
       <figcaption>${img(vedette.photo, { alt: "", sizes: "72px" })}<span><b>${esc(vedette.nom)}</b>${esc(vedette.fonction)}</span></figcaption>
     </figure>
     <ul class="temoins" data-defile>${autres.map((x) => temoin(x, temoignages.categories))}</ul>
+    <p class="temoignages__laisser" data-reveal><a class="lien" href="/temoignage/">Laisser un témoignage ${icon.fleche}</a></p>
   </div>
 </section>`;
 
