@@ -249,3 +249,6 @@ body.cookies-ouvert .barre-mobile { display: none !important; }
 body { top: 0 !important; position: static !important; }
 .goog-text-highlight, font[style] { background: none !important; box-shadow: none !important; }
 @media (max-width: 380px) { .marque span { white-space: nowrap; font-size: 1.12rem; } .entete__in { gap: var(--e-3); } }
+
+.cookies__liens { font-size: var(--t-petit); margin: 6px 0 10px; }
+.cookies__liens a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
